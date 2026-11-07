@@ -1,5 +1,3 @@
-# Arthiq: a voice-first AI agent for kirana udhar
-
 Team SETU (Aryan Chouhan, Drishti Jain), MITS Gwalior. Paytm Build for India AI Hackathon, track: Merchant Growth AI.
 
 One spoken sentence updates ledger + stock + due date after a spoken read-back and "yes".
